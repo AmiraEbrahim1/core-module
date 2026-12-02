@@ -1,0 +1,13 @@
+{
+  "name": "assignment2",
+  "version": "1.0.0",
+  "description": "Assignment 2 - Node.js core modules, HTTP CRUD and bonus",
+  "main": "part2/server.js",
+  "scripts": {
+    "part1": "node part1/index.js",
+    "start": "node part2/server.js",
+    "dev": "node --watch part2/server.js",
+    "bonus": "node bonus.js"
+  },
+  "license": "ISC"
+}
